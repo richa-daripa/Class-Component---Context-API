@@ -1,5 +1,6 @@
 import React, { Component } from 'react'
-import { CartContext } from './src/CartContext';
+import { CartContext } from './CartContext';
+
 
 export default class Cart extends Component {
    static contextType = CartContext;
